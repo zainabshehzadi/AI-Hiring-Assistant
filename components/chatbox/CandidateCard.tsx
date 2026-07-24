@@ -68,15 +68,7 @@ export default function CandidateCard({
         {summary}
       </p>
 
-      {/* <div className="mt-6 flex gap-3">
-        <button className="rounded-xl bg-cyan-500 px-4 py-2 font-semibold text-black hover:bg-cyan-400">
-          View Profile
-        </button>
-
-        <button className="rounded-xl border border-slate-600 px-4 py-2 hover:bg-slate-800">
-          Generate Questions
-        </button>
-      </div> */}
+  
     </div>
   );
 }
